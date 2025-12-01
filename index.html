@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brylle Nickolo D. Abuan | BSIT Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="dark-mode">
+    
+    <header class="main-header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Brylle Abuan</a>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button id="mode-toggle" class="mode-toggle-btn">☀️/🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="home" class="hero section-padding container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight-text">Brylle Nickolo D. Abuan</span></h1>
+                <p class="tagline">Building responsive and scalable web solutions, one line of code at a time.</p>
+                <p class="typewriter-text highlight-text"></p> 
+            </div>
+            <div class="hero-image-container">
+                <img src="profile-brylle-abuan.jpg" alt="Professional profile of Brylle Abuan" class="profile-photo" id="profile-brylle-abuan">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="about" class="about section-padding container">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="bio-text">
+                    <p><strong>Course/Year:</strong> BSIT 2-L</p>
+                    <p><strong>Age:</strong> 19 years old</p>
+                    <p>As a BSIT student, I am passionate about Web Development and mastering the fundamentals of clean code and modern UI/UX principles. My current focus is on building interactive, user-friendly interfaces using Vanilla JavaScript, a skill I'm excited to apply to create efficient and impactful digital solutions.</p>
+                </div>
+                
+                <div class="skills-container">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-item" data-skill="90">
+                        <label>HTML5</label><div class="skill-bar"><div class="skill-fill html-skill"></div></div>
+                    </div>
+                    <div class="skill-item" data-skill="85">
+                        <label>CSS</label><div class="skill-bar"><div class="skill-fill css-skill"></div></div>
+                    </div>
+                    <div class="skill-item" data-skill="75">
+                        <label>JavaScript</label><div class="skill-bar"><div class="skill-fill js-skill"></div></div>
+                    </div>
+                    <div class="skill-item" data-skill="50">
+                        <label>SQL / MS Access</label><div class="skill-bar"><div class="skill-fill sql-skill"></div></div>
+                    </div>
+                    <div class="skill-item" data-skill="45">
+                        <label>VB.NET</label><div class="skill-bar"><div class="skill-fill vbnet-skill"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="projects" class="projects section-padding container">
+            <h2>Featured Projects</h2>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                <button class="filter-btn" data-filter="css">CSS/HTML</button>
+                <button class="filter-btn" data-filter="dotnet">VB.NET/Database</button>
+            </div>
+
+            <div class="project-grid">
+
+                <div class="project-card" data-tech="javascript">
+                    <h3 class="project-title">E-Commerce Cart System</h3>
+                    <p class="project-description">A simple front-end shopping cart simulation demonstrating item management, quantity updates, and total calculation using pure JavaScript DOM manipulation.</p>
+                    <p class="project-tech">**Tech:** HTML5, CSS3, **Vanilla JavaScript**</p>
+                </div>
+
+                <div class="project-card" data-tech="css">
+                    <h3 class="project-title">The Tech Digest Blog Layout</h3>
+                    <p class="project-description">A fully responsive, modern blog layout showcasing mastery of CSS Grid and Flexbox for clean article presentation across all devices.</p>
+                    <p class="project-tech">**Tech:** HTML5, **CSS3 (Grid/Flex)**, Media Queries</p>
+                    <div class="project-images">
+                        <img src="proj-techdigest-main.png" alt="Main view of the responsive blog landing page" class="project-img" id="proj-techdigest-main">
+                    </div>
+                </div>
+                
+                <div class="project-card" data-tech="dotnet">
+                    <h3 class="project-title">Desktop Shopping Cart (VB.NET)</h3>
+                    <p class="project-description">A desktop application demonstrating basic CRUD operations for product inventory and a working cart form, integrated with a **Microsoft Access** database.</p>
+                    <p class="project-tech">**Tech:** **VB.NET**, Windows Forms, **Microsoft Access SQL**</p>
+                    <div class="project-images">
+                        <img src="proj-vbnetcart-main.png" alt="Screenshot of the main product form (shoes2)" class="project-img" id="proj-vbnetcart-main">
+                    </div>
+                </div>
+
+                <div class="project-card" data-tech="javascript">
+                    <h3 class="project-title">API Quote Generator</h3>
+                    <p class="project-description">A simple application using the native Fetch API to retrieve and display random quotes or jokes upon button click, demonstrating asynchronous programming.</p>
+                    <p class="project-tech">**Tech:** HTML5, CSS3, **Fetch API**</p>
+                    <div class="project-images">
+                        <img src="proj-apiviz-main.png" alt="Main screenshot of the API application interface" class="project-img" id="proj-apiviz-main">
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="experience" class="experience section-padding container">
+            <h2>Education & Experience</h2>
+            <div class="timeline-container">
+                
+                <div class="timeline-item" data-aos="slide-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>BSIT 2-L Student</h3>
+                        <p class="date">2024 - Present</p>
+                        <p>Focusing on advanced data structures, Object-Oriented Programming (OOP) principles, and further exploration into full-stack development concepts.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="slide-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Interactive Web Portfolio Project</h3>
+                        <p class="date">October 2025</p>
+                        <p>Self-directed project to master vanilla HTML, CSS, and JavaScript, focusing on responsiveness, interactivity, and modern design principles (This project!).</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="slide-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>VB.NET Shopping Cart Application</h3>
+                        <p class="date">Spring 2025</p>
+                        <p>Developed a multi-form desktop application for managing products and a central cart using **VB.NET** and a **Microsoft Access** database, demonstrating basic CRUD and relational database management.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="contact section-padding container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                
+                <div class="contact-details">
+                    <p>I am actively seeking opportunities to apply my skills. Feel free to connect or send a message!</p>
+                    <p><strong>Email:</strong> abuanbrylle09@gmail.com</p>
+                    <p><strong>Cellphone Number:</strong> 09920270193</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/bwayllee" target="_blank" aria-label="Facebook Profile">
+                            <img src="facebook.png" alt="Facebook Logo" class="social-icon">
+                        </a>
+
+                        <a href="https://www.instagram.com/bwaylleee_/" target="_blank" aria-label="Instagram Profile">
+                            <img src="instagram.png" alt="Instagram Logo" class="social-icon">
+                        </a>
+
+                        <a href="https://www.youtube.com/@brylleabuan8499" target="_blank" aria-label="YouTube Channel">
+                            <img src="youtube.png" alt="YouTube Logo" class="social-icon">
+                        </a>
+
+                    </div>
+                </div>
+                
+                <form class="contact-form" action="https://formspree.io/f/[your-unique-id]" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="_replyto" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    
+    <button id="scroll-to-top" class="scroll-btn" aria-label="Scroll back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
